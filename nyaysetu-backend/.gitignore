@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+
+# DB
+*.sqlite3
+
+# Models / Cache
+.whisper/
+.cache/
+
+# Local
+.idea/
+.vscode/
